@@ -1,0 +1,24 @@
+# Build output
+build/
+*.o
+*.obj
+*.exe
+*.out
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Chess-specific (later)
+*.pgn
+*.epd
+engines/
+books/
