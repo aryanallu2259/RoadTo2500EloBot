@@ -22,3 +22,11 @@ Makefile
 *.epd
 engines/
 books/
+
+# Secrets
+.env
+.env.local
+*.key
+*.pem
+secrets/
+config.local.*
