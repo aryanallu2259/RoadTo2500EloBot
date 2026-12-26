@@ -11,5 +11,8 @@ Progress Documentation:
     - I started lesson 1.1 on learncpp but had issues running c++ code on my environment.
     - Spent time debugging the issue still working on it.
 
-
+12/25/2026:
+    - Spent 45 minutes debugging the issue with the code not compiling for some reason.
+    - It ended up being a path issue but I finally got it working.
+    - Spent some time reviewing concepts learned yesterday.
     
