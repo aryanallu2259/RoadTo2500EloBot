@@ -1,7 +1,11 @@
 #include <iostream>
 
+
 int main()
-{
-    std::cout << "Hello Worldsssss";
-    return 0;
-}
+    {
+        int a {};
+        std::cin >> a;
+        std::cout << a;
+        return 0;
+    }
+

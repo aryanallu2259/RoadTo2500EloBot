@@ -15,4 +15,11 @@ Progress Documentation:
     - Spent 45 minutes debugging the issue with the code not compiling for some reason.
     - It ended up being a path issue but I finally got it working.
     - Spent some time reviewing concepts learned yesterday.
-    
+
+12/26/2026:
+    - Got no work done.
+
+12/27/2026:
+    - Completed learncpp till lesson 1.6.
+    - Learned about IO and how to get user input and store variables.
+    - It is similar to Java just learning the difference in syntax currently.
