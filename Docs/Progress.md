@@ -23,3 +23,11 @@ Progress Documentation:
     - Completed learncpp till lesson 1.6.
     - Learned about IO and how to get user input and store variables.
     - It is similar to Java just learning the difference in syntax currently.
+
+12/28/2026:
+    - My software engineering job took up the whole day, no work done for today.
+
+12/29/2026:
+    - Focused more on my startup and learning more AI workflows today.
+    - Completed till Lesson 1.9 on learncpp.
+    - It mainly covered more syntax basics, minor review but still helpful.
